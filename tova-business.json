@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-09T02:05:28.973Z",
+  "slug": "dogswimspa",
+  "name": "Dog Swim Spa",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Pet shops",
+    "niche": "pet shops",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6433490424",
+    "email": "swimming@dogswimspa.co.nz",
+    "address": "Waterholes Road, Rolleston"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/298563400290834"
+  },
+  "about": {
+    "overview": "Dog swimming pool and spa, low impact exercise for your dog, for recreation, therapy, recovery after operations or strength building, bring your canine friend swimming.",
+    "tagline": "Swimming For Your Dog's Health, Recovery Or Recreation"
+  },
+  "before": {
+    "url": "https://www.dogswimspa.co.nz/",
+    "domain": "dogswimspa.co.nz",
+    "finalUrl": "https://dogswimspa.co.nz/",
+    "title": "Dog swimming pool and spa, improve your dog's health, for therapy and exercise, bring your canine friend swimming, Templeton, Christchurch",
+    "pages": 10,
+    "score": 47,
+    "assessedAt": "2026-12-08T13:57:04.112Z",
+    "issues": [
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "3 deprecated tags and 0 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "14 of 19 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/dog-swim-spa/",
+    "repoUrl": "https://github.com/tova-studio/dog-swim-spa",
+    "generator": "claude",
+    "accent": "#ff00ff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-09T02:05:28.973Z"
+  }
+}
